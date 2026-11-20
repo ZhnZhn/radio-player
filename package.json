@@ -30,7 +30,7 @@
     "@babel/runtime": "^7.29.14",
     "howler": "^2.2.4",
     "preact": "^11.2.0",
-    "react-redux": "^9.3.0",
+    "react-redux": "^9.3.1",
     "redux": "^5.0.1"
   },
   "devDependencies": {
