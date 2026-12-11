@@ -27,17 +27,17 @@
     "url": "https://github.com/ZhnZhn/radio-player.git"
   },
   "dependencies": {
-    "@babel/runtime": "^7.29.17",
+    "@babel/runtime": "^7.29.19",
     "howler": "^2.2.4",
     "preact": "^11.3.0",
     "react-redux": "^9.3.1",
     "redux": "^5.0.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^7.29.19",
     "@babel/eslint-parser": "^7.29.17",
     "@babel/plugin-transform-react-jsx": "^7.29.17",
-    "@babel/plugin-transform-runtime": "^7.29.17",
+    "@babel/plugin-transform-runtime": "^7.29.18",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-react": "^7.29.17",
     "@babel/preset-typescript": "^7.29.17",
@@ -60,7 +60,7 @@
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "html-webpack-plugin": "^5.6.8",
+    "html-rspack-plugin": "^6.1.12",
     "react-refresh": "^0.18.0",
     "terser-webpack-plugin": "^5.6.1",
     "ts-loader": "^9.6.2",
