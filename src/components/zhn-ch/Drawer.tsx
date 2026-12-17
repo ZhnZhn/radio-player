@@ -10,9 +10,9 @@ import {
 
 import { HK_OPEN_DRAWER } from '../hotkeys/hotkeys';
 import useHotKey from '../hotkeys/useHotKey';
+import useBackgrounStyle from '../hooks/useBackgroundStyle';
 import useKeyEscape from '../hooks/useKeyEscape';
 import AppContext from '../AppContext';
-import uiThemeImpl from '../ui-theme/uiTheme';
 
 interface DrawerProps {
   btStyle?: CSSProperties
@@ -58,7 +58,7 @@ const Drawer = ({
     useSelector
   } = useContext(AppContext)
   , isOpen = useSelector(sApp.isDrawer)
-  , uiTheme = useSelector(sApp.uiTheme)    
+  , bgStyle = useBackgrounStyle()  
   , _refBt = useHotKey(HK_OPEN_DRAWER, toggleDrawer)
   , _onClickWrapper = isOpen
       ? toggleDrawer
@@ -73,7 +73,7 @@ const Drawer = ({
 
   const _asideStyle = {
       ...(isOpen ? S_DRAWER_ON : S_DRAWER_OFF),
-      ...uiThemeImpl.toBg(uiTheme)
+      ...bgStyle
     }
   , _drawerModalStyle = isOpen
        ? S_MODAL_ON

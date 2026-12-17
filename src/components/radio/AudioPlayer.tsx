@@ -17,6 +17,7 @@ import {
 
 import { HAS_MEDIA_SESSION } from '../has';
 import AppContext from '../AppContext';
+import useBackgroundStyle from '../hooks/useBackgroundStyle';
 
 import sound from '../../sound/sound';
 import Radio from './Radio';
@@ -71,7 +72,8 @@ const AudioPlayer = () => {
     sApp, 
     useSelector
   } = useContext(AppContext)  
-  , station = useSelector(sApp.currentStation)
+  , station = useSelector(sApp.currentStation)  
+  , bgStyle = useBackgroundStyle()
   , [
     state, 
     dispatch
@@ -154,7 +156,7 @@ const AudioPlayer = () => {
   }, [station])
   
   return (
-    <div className={CL_AUDIO_PLAYER}>
+    <div className={CL_AUDIO_PLAYER} style={bgStyle}>
       <Radio.Volume
         volume={volume}
         setVolume={_setVolume}
