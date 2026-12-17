@@ -10,11 +10,13 @@ export type StationType = {
 
 export type StationFilterType = (item: StationType) => boolean
 
-export type CategoriesType = 'alternative'
+export type CategoriesType = 'ai generated'
+ | 'alternative'
  | 'chillout'
  | 'classical'
  | 'country'
  | 'instrumental'
+ | 'news'
  | 'piano'
  | 'pop'
  | 'sport'
