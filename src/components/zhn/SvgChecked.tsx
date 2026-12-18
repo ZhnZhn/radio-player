@@ -1,5 +1,5 @@
 import type { CSSProperties } from '../types';
-import Svg from './Svg';
+import { Svg } from './Svg';
 
 interface SvgCheckedProps {
   style?: CSSProperties,

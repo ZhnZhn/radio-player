@@ -3,7 +3,7 @@ import type {
   TabIndexType 
 } from "../types";
 
-import Svg from './Svg';
+import { Svg } from './Svg';
 
 interface SvgCloseProps {
   className?: string, 

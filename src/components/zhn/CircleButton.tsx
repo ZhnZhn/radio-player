@@ -3,9 +3,9 @@ import type { CircleButtonProps } from './types';
 
 import { HAS_TOUCH_EVENT } from '../has';
 import useHotKey from '../hotkeys/useHotKey';
-import Svg from './Svg';
+import { Svg } from './Svg';
 
-const CL = 'bt-circle';
+const CL_BT_CIRCLE = 'bt-circle';
 
 const CircleButton = ({  
   hotKey,
@@ -23,9 +23,9 @@ const CircleButton = ({
   , _refBt = useHotKey(hotKey, onClick);
   return (
     <button    
-      type="button"
       ref={_refBt}      
-      className={CL}      
+      type="button"      
+      className={CL_BT_CIRCLE}      
       aria-label={ariaLabel}
       {..._handlers}
       onClick={onClick}
