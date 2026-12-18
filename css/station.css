@@ -5,14 +5,10 @@
 }
 
 .item-descr__more {
-  display: inline-block;
   position: absolute;
-  right: 6px;
-  top: 0;
-  width: 18px;
-  height: 18px;
-  color: black;  
-  transition: transform 400ms ease-out;
+  top: 12px;
+  right: 12px;
+  stroke: currentColor;  
 }
 
 .station-descr {
