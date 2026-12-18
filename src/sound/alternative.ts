@@ -20,11 +20,6 @@ const alternative: StationType[] = [{
     src: 'https://streaming.nrjaudio.fm/ou4swshtd2ko',
     br: 128
   },{
-    title: "France: Nostalgie FM",
-    src: 'https://scdn.nrjaudio.fm/fr/30601/aac_64.mp3?origine=playernostalgie&aw_0_req.userConsent=undefined&cdn_path=audio_lbs8',
-    siteUrl: 'https://www.nostalgie.fr',
-    br: 128
-  },{
     title: 'France: Radio Courtoisie',
     src: 'https://ice.creacast.com/radio-courtoisie',
     br: 128

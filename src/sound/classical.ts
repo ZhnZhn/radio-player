@@ -3,7 +3,7 @@ import type { StationType } from "./types";
 const classical: StationType[] = [
   {
     title: 'France: La Grande Musique Baroque',
-    src: 'https://stream.rcs.revma.com/1g8a3ufsyp3vv',
+    src: 'https://stream.rcs.revma.com/1g8a3ufsyp3vv',    
     br: 320
   },{
     title: 'France: Musique Opera',
@@ -13,11 +13,6 @@ const classical: StationType[] = [
     title: 'France: Radio Classique',
     src: 'https://str0.creacast.com/classique1',
     br: 128
-  },{
-    title: 'Germany: Hamburg Klassik 98.1 FM',
-    src: 'https://klassikr.streamabc.net/klassikradio-simulcast-mp3-mq?sABC=5p7684ns%23%233ros3r7q49np68nq09sorn0021437803%23enqvbqr&amsparams=playerid:radiode;skey:1551271087',
-    siteUrl: 'https://www.klassikradio.de',
-    br: 192
   },{
     title: 'Netherland: NPO Radio 4',
     src: 'https://icecast.omroep.nl/radio4-bb-mp3',
@@ -61,8 +56,8 @@ const classical: StationType[] = [
     src: 'https://kbaq.streamguys1.com/kbaq_aac_64',
     br: 65
   },{
-    title: "USA: New York WQXR",
-    src: 'https://stream.wqxr.org/wqxr-web?nyprBrowserId=5fad42cad0701918',
+    title: "USA: New York WQXR",   
+    src: 'https://stream.wqxr.org/wqxr-web',
     siteUrl: 'https://www.wqxr.org',
     br: 128
   }
