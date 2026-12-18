@@ -10,15 +10,20 @@ interface CategoryProps {
   br?: number;
 }
 
+const _crCategoryTitle = (
+  category: CategoriesType 
+) => category === 'ai generated'
+  ? 'AI Generated'
+  : toFirstUpperCase(category);
+
 const Category = ({ 
   category, 
   br 
-}: CategoryProps) => {      
-   return isNotEmptyStr(category) ? (
-     <div style={S_CATEGORY}>              
-        {toFirstUpperCase(category)}{br ? ` (${br} Kbps)` : ''}       
-     </div>
-   ) : null;
-}
+}: CategoryProps) => isNotEmptyStr(category) ? (
+  <div style={S_CATEGORY}>              
+    {_crCategoryTitle(category)}{br ? ` (${br} Kbps)` : ''}       
+  </div>
+) : null;
+
 
 export default Category
