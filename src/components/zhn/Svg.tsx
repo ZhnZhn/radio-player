@@ -7,6 +7,8 @@ import type {
 interface SvgProps extends ComponentPropsWithoutRef<"svg"> {
     w: number | string;
     h?: number | string;
+    width?: string;
+    height?: string;
 }
 
 export const Svg = ({
@@ -28,16 +30,19 @@ export const Svg = ({
 
 
 interface SvgArrowProps {
+  className?: string
   style?: CSSProperties
 }
 
-export const SvgArrowDown = ({
-  style
-}: SvgArrowProps) => (
+export const SvgArrowDown = (props: SvgArrowProps) => (
   <Svg
-    w="20"
+    w={20}
+    width="20px"
+    height="20px"
     focusable="false"
-    style={style}
+    strokeWidth="2"
+    strokeLinecap="round"
+    {...props}
   >
     <path d="M 3,6 L 10,12.5 M 10,12.5 L 17,6" />
   </Svg>
