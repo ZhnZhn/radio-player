@@ -1,8 +1,10 @@
 import type { CSSProperties } from "../types";
+import { COLOR_RADIO } from "../styleFn";
 
-export const S_ARROW_OPEN: CSSProperties = {
-  transform: 'rotate(90deg) scale(1.3, 1.3) translate(14px, -10px)'
+export const S_ARROW_DOWN_OPEN: CSSProperties = {
+  color: COLOR_RADIO
 }
+
 export const S_LINK: CSSProperties = {
   color: '#04477b',
   fontSize: '17px',

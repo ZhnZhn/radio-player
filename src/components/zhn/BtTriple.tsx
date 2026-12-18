@@ -7,7 +7,9 @@ import {
   useState, 
   useMemo
 } from '../uiApi';
-import crCn from '../crCn';
+import { 
+  crCn 
+} from '../styleFn';
 
 type BtValueType = '1' | '2' | '3'
 

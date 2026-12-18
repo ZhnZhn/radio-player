@@ -6,7 +6,7 @@ import type {
 } from '../types';
 
 import useThrottleClick from '../hooks/useThrottleClick';
-import crCn from '../crCn';
+import { crCn } from '../styleFn';
 import CaptionInput from './CaptionInput';
 
 interface FlatButtonProps {  

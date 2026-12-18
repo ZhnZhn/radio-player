@@ -1,12 +1,11 @@
 import { useContext } from '../uiApi';
+import { COLOR_RADIO } from '../styleFn';
 
 import AppContext from '../AppContext';
 
 import SvgChecked from '../zhn/SvgChecked';
 import FlatButton  from '../zhn-m/FlatButton';
 import { CL_BT } from './style';
-
-const SVG_CHECKED_COLOR = '#00bcd4';
 
 const CategoriesList = () => {
   const {    
@@ -36,7 +35,7 @@ const CategoriesList = () => {
                 : () => addCategory(category)
               }
             >
-              { _is && <SvgChecked color={SVG_CHECKED_COLOR} /> }
+              { _is && <SvgChecked color={COLOR_RADIO} /> }
             </FlatButton>
           </li>
         )

@@ -1,4 +1,5 @@
 import type { CSSProperties } from "../types";
+import { COLOR_RADIO } from "../styleFn";
 
 export const S_ROW: CSSProperties = {
   height: 35,
@@ -11,12 +12,12 @@ export const S_SLIDER: CSSProperties = {
   marginRight: 16
 }
 export const S_VOLUME: CSSProperties = {
-  position: 'relative',
-  top: -10,
   display: 'inline-block',
-  color: '#00bcd4',
+  position: 'relative',
+  top: -10,    
   width: 46,
   paddingLeft: 5,
+  color: COLOR_RADIO,
   fontSize: 22,
   fontWeight: 400
 }
