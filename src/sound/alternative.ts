@@ -1,11 +1,6 @@
 import type { StationType } from "./types";
 
 const alternative: StationType[] = [{
-    title: 'Canada: American Roots',
-    src: 'https://igor.torontocast.com:2275/stream',
-    siteUrl: 'https://www.americanrootsradio.com',
-    br: 64
-  },{
     title: 'France: Cinemix',
     src: 'https://kathy.torontocast.com:1825/stream',
     siteUrl: 'https://www.cinemix.radio',
@@ -43,6 +38,10 @@ const alternative: StationType[] = [{
     title: 'USA: Jazz 90.1',
     src: 'https://greece-media.monroe.edu/wgmc.mp3',
     br: 128
+  },{
+    title: 'USA: 101 Smooth Jazz',
+    src: 'https://jking.cdnstream1.com/b22139_128mp3',
+    br: 192 
   },{
     title: 'USA: The Austin Music Experience',
     src: 'https://kut.streamguys1.com/amx-web',

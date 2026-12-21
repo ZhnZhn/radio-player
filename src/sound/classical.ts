@@ -52,6 +52,11 @@ const classical: StationType[] = [
     src: 'https://14133.live.streamtheworld.com/KUSCMP256.mp3',
     br: 256
   },{
+    title: 'USA: Classic Vinyl HD',
+    src: 'https://icecast.walmradio.com:8443/classic',
+    siteUrl: 'https://walmradio.com/classic',
+    br: 320 
+  },{
     title: 'USA: KBACH',
     src: 'https://kbaq.streamguys1.com/kbaq_aac_64',
     br: 65
