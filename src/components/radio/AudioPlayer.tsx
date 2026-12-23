@@ -20,7 +20,9 @@ import AppContext from '../AppContext';
 import useBackgroundStyle from '../hooks/useBackgroundStyle';
 
 import sound from '../../sound/sound';
-import Radio from './Radio';
+
+import BtPlayOrPause from '../zhn/BtPlayOrPause';
+import RadioVolume from './RadioVolume';
 import Title from './Title';
 import Equalizer from './Equalizer';
 
@@ -157,17 +159,17 @@ const AudioPlayer = () => {
   
   return (
     <div className={CL_AUDIO_PLAYER} style={bgStyle}>
-      <Radio.Volume
+      <RadioVolume
         volume={volume}
         setVolume={_setVolume}
         onIncrease={_increaseVolume}
         onDecrease={_decreaseVolume}
       />
       <div style={S_TITLE_CONT}>
-        <Radio.Command
+        <BtPlayOrPause
           isPlaying={isPlaying}
           onPlay={play}
-          onStop={pause}
+          onPause={pause}
         />
         <Title
           station={station}

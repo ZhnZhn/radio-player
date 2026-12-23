@@ -1,6 +1,6 @@
 import useHotKeysHandler from './hotkeys/useHotKeysHandler'
 
-import Radio from './radio/Radio';
+import StationList from './radio/StationList';
 import AudioPlayer from './radio/AudioPlayer';
 
 const CL = "app-radio-player";
@@ -11,7 +11,7 @@ const App = () => {
   return (          
     <div className={CL}>
       <AudioPlayer />
-      <Radio.List  />
+      <StationList />
     </div>          
   );
 }
