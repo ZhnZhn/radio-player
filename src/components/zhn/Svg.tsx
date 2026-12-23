@@ -47,5 +47,3 @@ export const SvgArrowDown = (props: SvgArrowProps) => (
     <path d="M 3,6 L 10,12.5 M 10,12.5 L 17,6" />
   </Svg>
 )
-
-export default Svg

@@ -9,8 +9,11 @@ import {
 } from '../hotkeys/hotkeys';
 
 import InputSlider from '../zhn/InputSlider';
-import BtMinus from '../zhn/BtMinus';
-import BtPlus from '../zhn/BtPlus';
+import { 
+  BtMinus, 
+  BtPlus 
+} from '../zhn/CircleButton';
+
 import HeaderDrawer from '../drawer/HeaderDrawer';
 import {
   S_ROW,

@@ -7,7 +7,7 @@ import { Svg } from './Svg';
 
 const CL_BT_CIRCLE = 'bt-circle';
 
-const CircleButton = ({  
+export const CircleButton = ({  
   hotKey,
   ariaLabel,
   onMouseDown, 
@@ -39,4 +39,15 @@ const CircleButton = ({
    );
 };
 
-export default CircleButton
+export const BtMinus = (props: CircleButtonProps) => (
+  <CircleButton {...props}>
+    <path d="M8 16 H24" strokeWidth="3" />
+  </CircleButton>
+)
+
+export const BtPlus = (props: CircleButtonProps) => (
+  <CircleButton {...props}>
+    <path d="M8 16 H24" strokeWidth="3" />
+    <path d="M16 8 V24" strokeWidth="3" />
+  </CircleButton>
+)
