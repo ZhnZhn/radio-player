@@ -36,11 +36,6 @@ const pop: StationType[] = [{
     src: 'https://loveradio.streamingmedia.it/england',
     br: 195
   },{
-    title: 'USA: 977 Hits Radio',
-    src: 'https://19763.live.streamtheworld.com/977_HITSAAC_SC',
-    siteUrl: 'https://hitsradio.com',
-    br: 64
-  },{
     title: 'USA: 99.9 Kiss FM',
     src: 'https://ais-edge90-dal03.cdnstream.com/2797_64.aac',
     br: 64 

@@ -1,6 +1,10 @@
 import type { StationType } from "./types";
 
 const news: StationType[] = [{
+    title: 'France: France Info',
+    src: 'https://icecast.radiofrance.fr/franceinfo-hifi.aac',
+    br: 192
+   },{
     title: 'France: Slow English FM',
     src: 'https://slowenglish.fm/live.mp3'
    },{

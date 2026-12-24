@@ -42,11 +42,6 @@ const alternative: StationType[] = [{
     title: 'USA: 101 Smooth Jazz',
     src: 'https://jking.cdnstream1.com/b22139_128mp3',
     br: 192 
-  },{
-    title: 'USA: The Austin Music Experience',
-    src: 'https://kut.streamguys1.com/amx-web',
-    siteUrl: 'https://kutx.org',
-    br: 192
   }
 ]
 

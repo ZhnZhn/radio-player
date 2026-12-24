@@ -14,6 +14,11 @@ const classical: StationType[] = [
     src: 'https://str0.creacast.com/classique1',
     br: 128
   },{
+    title: 'Netherland: Christmas Hits Radio NL',
+    src: 'https://stream06.dotpoint.nl:8006/stream',
+    siteUrl: 'https://www.christmashits.net',
+    br: 128
+  },{
     title: 'Netherland: NPO Radio 4',
     src: 'https://icecast.omroep.nl/radio4-bb-mp3',
     siteUrl: 'https://www.radio4.nl',
